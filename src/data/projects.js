@@ -7,17 +7,21 @@
 const projects = [
   {
     id: "diario-de-bordo",
-    title: "Diário de Bordo",
-    kind: "Sistema interno feito com IA",
+    title: "MX Diário de Bordo",
+    kind: "Sistema em produção, feito com IA",
     description:
-      "Sistema que idealizei e desenvolvi com apoio de IA na MX Soluções para registrar as ocorrências operacionais do dia, como falta de funcionários e rompimentos. Tem linha do tempo por horário, filtros por usuário e categoria, histórico de diários e exportação em PDF para os gestores. Também cuido dos testes, das correções e das novas funcionalidades.",
+      "Sistema interno que idealizei e desenvolvi com apoio de IA na MX Soluções e que as equipes de suporte, NOC e comercial usam todo dia. Reúne a linha do tempo de cada turno, escalas semanais, calendário de férias com alerta de setor desfalcado, indicadores de faltas e atestados, rodízio de ligações, avisos e relatórios em PDF. Também cuido do servidor: deploy com Nginx e systemd, banco PostgreSQL com backup diário e permissões por perfil.",
     images: [
-      { src: "img/diario-de-bordo-1.jpg", alt: "lista de diários passados com a quantidade de atividades por dia" },
-      { src: "img/diario-de-bordo-2.jpg", alt: "linha do tempo do dia com filtros por usuário e categoria" },
+      { src: "img/diario-hoje.jpg", alt: "linha do tempo do dia com as ocorrências de cada equipe" },
+      { src: "img/diario-indicadores.jpg", alt: "indicadores de faltas e atestados por mês, dia da semana e setor" },
+      { src: "img/diario-ferias.jpg", alt: "calendário de férias com alerta de setor desfalcado" },
+      { src: "img/diario-escalas.jpg", alt: "escala semanal dos funcionários no tema claro" },
+      { src: "img/diario-login.jpg", alt: "tela de login" },
     ],
-    label: "Diário de Bordo · MX Soluções",
+    ratio: "16 / 10",
+    label: "MX Diário de Bordo",
     note: "Uso interno da MX Soluções, sem link público.",
-    tags: ["IA", "React", "Relatórios em PDF", "Uso real"],
+    tags: ["IA", "React", "Next.js", "Prisma", "PostgreSQL", "Nginx"],
     tint: "#2a2b33",
     accent: "#F5A623",
   },

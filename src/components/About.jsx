@@ -4,7 +4,7 @@ import ScrollText from "./ScrollText";
 import SplitText from "./ui/SplitText";
 
 const STATEMENT =
-  "Hoje uso IA para tudo: programar, depurar, documentar, estudar e resolver os problemas do dia a dia no suporte. Foi assim que criei o Diário de Bordo, um sistema interno da MX Soluções. O front-end deixou de ser meu foco. Agora quero entender a IA a fundo, da engenharia de prompt aos modelos rodando na minha própria máquina, e aplicá-la em suporte e automação.";
+  "Hoje uso IA para tudo: programar, depurar, documentar, estudar e resolver os problemas do dia a dia no suporte. Foi assim que criei o MX Diário de Bordo, um sistema que roda em produção na MX Soluções. O front-end deixou de ser meu foco. Agora quero entender a IA a fundo, da engenharia de prompt aos modelos rodando na minha própria máquina, e aplicá-la em suporte e automação.";
 
 const FACTS = [
   { term: "Foco", desc: "IA aplicada a suporte e automação" },

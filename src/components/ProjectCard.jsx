@@ -50,7 +50,7 @@ function Gallery({ images, title }) {
 }
 
 export default function ProjectCard({ project }) {
-  const { title, kind, description, video, poster, image, images, url, label, note, tags, tint, accent } =
+  const { title, kind, description, video, poster, image, images, ratio, url, label, note, tags, tint, accent } =
     project;
   const cardRef = useRef(null);
   const mediaRef = useRef(null);
@@ -152,7 +152,7 @@ export default function ProjectCard({ project }) {
             </span>
             <span className="browser__url">{label ?? domainOf(url)}</span>
           </div>
-          <div className="browser__screen">
+          <div className="browser__screen" style={ratio ? { aspectRatio: ratio } : undefined}>
             {images ? (
               <Gallery images={images} title={title} />
             ) : video ? (

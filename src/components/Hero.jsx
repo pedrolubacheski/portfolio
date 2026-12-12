@@ -12,8 +12,6 @@ const WORDS = [
   "modelos de IA locais",
 ];
 
-const RING_TEXT = "disponível para oportunidades ✦ disponível para oportunidades ✦ ";
-
 /**
  * Nome gigante cujas letras mudam de peso e largura conforme o cursor se aproxima
  * (a fonte Bricolage Grotesque é variável nos eixos wght e wdth).
@@ -65,14 +63,6 @@ export default function Hero() {
       <div className="hero__inner container">
         <div className="hero__badge">
           <div className="badge">
-            <svg className="badge__ring" viewBox="0 0 200 200" aria-hidden="true">
-              <defs>
-                <path id="ring-path" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0" />
-              </defs>
-              <text>
-                <textPath href="#ring-path">{RING_TEXT}</textPath>
-              </text>
-            </svg>
             <img
               className="badge__photo"
               src={asset("img/profile.png")}
@@ -80,9 +70,7 @@ export default function Hero() {
               width="400"
               height="400"
             />
-            <span className="badge__status" aria-hidden="true" />
           </div>
-          <span className="sr-only">Disponível para oportunidades</span>
         </div>
 
         <h1 ref={nameRef} className="hero__name">

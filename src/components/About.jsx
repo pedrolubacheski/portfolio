@@ -8,11 +8,11 @@ const STATEMENT =
 
 const FACTS = [
   { term: "Foco", desc: "IA aplicada a suporte e automação" },
-  { term: "Hoje", desc: "Estagiário de suporte na MX Soluções" },
-  { term: "Antes", desc: "Analista de suporte ERP na Almmati Sistemas" },
+  { term: "Hoje", desc: "Analista de suporte na Icondev, a partir de dezembro de 2026" },
+  { term: "Antes", desc: "Estágio de suporte na MX Soluções e suporte ERP na Almmati Sistemas" },
   { term: "Formação", desc: "Engenharia de Software na FAG, 2024 a 2027" },
   { term: "Extras", desc: "Inglês avançado e certificação em Analista de Requisitos (FAG, 2025)" },
-  { term: "Status", desc: "Disponível para oportunidades", live: true },
+  { term: "Status", desc: "Aberto a conversas sobre IA aplicada", live: true },
 ];
 
 const STACK = [

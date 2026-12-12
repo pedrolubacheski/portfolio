@@ -10,7 +10,7 @@ const projects = [
     title: "MX Diário de Bordo",
     kind: "Sistema em produção, feito com IA",
     description:
-      "Sistema interno que idealizei e desenvolvi com apoio de IA na MX Soluções e que as equipes de suporte, NOC e comercial usam todo dia. Reúne a linha do tempo de cada turno, escalas semanais, calendário de férias com alerta de setor desfalcado, indicadores de faltas e atestados, rodízio de ligações, avisos e relatórios em PDF. Também cuido do servidor: deploy com Nginx e systemd, banco PostgreSQL com backup diário e permissões por perfil.",
+      "Sistema interno que idealizei e desenvolvi com apoio de IA na MX Soluções e que as equipes de suporte, NOC e comercial usam todo dia. Reúne a linha do tempo de cada turno, escalas semanais, calendário de férias com alerta de setor desfalcado, indicadores de faltas e atestados, rodízio de ligações, avisos e relatórios em PDF. Também montei o servidor: deploy com Nginx e systemd, banco PostgreSQL com backup diário e permissões por perfil.",
     images: [
       { src: "img/diario-hoje.jpg", alt: "linha do tempo do dia com as ocorrências de cada equipe" },
       { src: "img/diario-indicadores.jpg", alt: "indicadores de faltas e atestados por mês, dia da semana e setor" },
